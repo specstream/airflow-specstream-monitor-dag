@@ -52,7 +52,7 @@ airflow variables set specstream_max_cents 500
 airflow variables set specstream_queries '["FMCSA new entrant program changes", "EU tender portal outage"]'
 ```
 
-Airflow masks a Variable whose name holds `api_key` in its logs and UI. A new SpecStream account has $2 of credit, no card.
+Airflow masks a Variable whose name holds `api_key` in its logs and UI. Rows are paid from purchased credit, such as the $49 of API credit in the [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter); the free sign up credit covers the searches.
 
 ## Test
 
